@@ -1,0 +1,1018 @@
+{
+  "raw": {
+    "rows": 208,
+    "missing": {
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "batch": 0,
+      "solv_ecfp_pca_0": 9,
+      "solv_ecfp_pca_1": 9,
+      "solv_ecfp_pca_2": 9,
+      "solv_ecfp_pca_3": 9,
+      "solv_ecfp_pca_4": 9,
+      "solv_ecfp_pca_5": 9,
+      "solv_ecfp_pca_6": 9,
+      "solv_ecfp_pca_7": 9,
+      "solv_ecfp_pca_8": 9,
+      "solv_ecfp_pca_9": 9,
+      "salt_ecfp_pca_0": 9,
+      "salt_ecfp_pca_1": 9,
+      "salt_ecfp_pca_2": 9,
+      "salt_ecfp_pca_3": 9,
+      "salt_ecfp_pca_4": 9,
+      "salt_ecfp_pca_5": 9,
+      "salt_ecfp_pca_6": 9,
+      "salt_ecfp_pca_7": 9,
+      "salt_ecfp_pca_8": 9,
+      "salt_ecfp_pca_9": 9,
+      "mol_wt_solv": 9,
+      "mol_wt_salt": 9,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 9,
+      "norm_capacity_1": 9,
+      "norm_capacity_2": 9,
+      "norm_capacity_3": 0,
+      "norm_capacity_4": 9,
+      "norm_capacity_5": 9,
+      "norm_capacity_6": 9,
+      "norm_capacity_7": 9,
+      "norm_capacity_8": 9,
+      "norm_capacity_9": 9,
+      "norm_capacity_10": 9,
+      "norm_capacity_11": 9,
+      "norm_capacity_12": 9,
+      "norm_capacity_13": 9,
+      "norm_capacity_14": 9,
+      "norm_capacity_15": 9,
+      "norm_capacity_16": 9,
+      "norm_capacity_17": 9,
+      "norm_capacity_18": 9,
+      "norm_capacity_19": 9,
+      "norm_capacity_20": 9,
+      "norm_capacity_21": 9,
+      "norm_capacity_22": 9,
+      "norm_capacity_23": 9,
+      "expt_test": 0
+    },
+    "infinite": {
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "batch": 0,
+      "solv_ecfp_pca_0": 0,
+      "solv_ecfp_pca_1": 0,
+      "solv_ecfp_pca_2": 0,
+      "solv_ecfp_pca_3": 0,
+      "solv_ecfp_pca_4": 0,
+      "solv_ecfp_pca_5": 0,
+      "solv_ecfp_pca_6": 0,
+      "solv_ecfp_pca_7": 0,
+      "solv_ecfp_pca_8": 0,
+      "solv_ecfp_pca_9": 0,
+      "salt_ecfp_pca_0": 0,
+      "salt_ecfp_pca_1": 0,
+      "salt_ecfp_pca_2": 0,
+      "salt_ecfp_pca_3": 0,
+      "salt_ecfp_pca_4": 0,
+      "salt_ecfp_pca_5": 0,
+      "salt_ecfp_pca_6": 0,
+      "salt_ecfp_pca_7": 0,
+      "salt_ecfp_pca_8": 0,
+      "salt_ecfp_pca_9": 0,
+      "mol_wt_solv": 0,
+      "mol_wt_salt": 0,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 0,
+      "norm_capacity_1": 0,
+      "norm_capacity_2": 0,
+      "norm_capacity_3": 0,
+      "norm_capacity_4": 0,
+      "norm_capacity_5": 0,
+      "norm_capacity_6": 0,
+      "norm_capacity_7": 0,
+      "norm_capacity_8": 0,
+      "norm_capacity_9": 0,
+      "norm_capacity_10": 0,
+      "norm_capacity_11": 0,
+      "norm_capacity_12": 0,
+      "norm_capacity_13": 0,
+      "norm_capacity_14": 0,
+      "norm_capacity_15": 0,
+      "norm_capacity_16": 0,
+      "norm_capacity_17": 0,
+      "norm_capacity_18": 0,
+      "norm_capacity_19": 0,
+      "norm_capacity_20": 0,
+      "norm_capacity_21": 0,
+      "norm_capacity_22": 0,
+      "norm_capacity_23": 0,
+      "expt_test": 0
+    },
+    "features": {
+      "solv_ecfp_pca_0": {
+        "mean": -0.4754689089095477,
+        "std": 0.792057244277534,
+        "min": -1.61837021,
+        "max": 1.447439595
+      },
+      "solv_ecfp_pca_1": {
+        "mean": -1.179266111356784,
+        "std": 0.49881124627591467,
+        "min": -1.86306934,
+        "max": 0.636089802
+      },
+      "solv_ecfp_pca_2": {
+        "mean": 0.7430430366683417,
+        "std": 0.42985673441999384,
+        "min": -0.316575343,
+        "max": 1.726344181
+      },
+      "solv_ecfp_pca_3": {
+        "mean": -0.22668737786432164,
+        "std": 0.5856025265545536,
+        "min": -0.934742084,
+        "max": 1.444529414
+      },
+      "solv_ecfp_pca_4": {
+        "mean": -0.025543373507537673,
+        "std": 0.5021225350532476,
+        "min": -1.12770827,
+        "max": 1.109053402
+      },
+      "solv_ecfp_pca_5": {
+        "mean": 0.1345149887035176,
+        "std": 0.5097447213992542,
+        "min": -0.895699857,
+        "max": 1.295648251
+      },
+      "solv_ecfp_pca_6": {
+        "mean": 0.2865714561909548,
+        "std": 0.7457294944294414,
+        "min": -1.378522327,
+        "max": 1.573874667
+      },
+      "solv_ecfp_pca_7": {
+        "mean": 0.24164566402010051,
+        "std": 0.4209980874192878,
+        "min": -0.874409656,
+        "max": 1.288009264
+      },
+      "solv_ecfp_pca_8": {
+        "mean": -0.3277184515678392,
+        "std": 0.43455489915987644,
+        "min": -1.325942591,
+        "max": 0.769220281
+      },
+      "solv_ecfp_pca_9": {
+        "mean": -0.5438500637286432,
+        "std": 0.3403940717299975,
+        "min": -1.341981685,
+        "max": 0.417589841
+      },
+      "salt_ecfp_pca_0": {
+        "mean": -2.1031802298844218,
+        "std": 0.23468118846652739,
+        "min": -2.371316852,
+        "max": -1.503904056
+      },
+      "salt_ecfp_pca_1": {
+        "mean": -0.4375645601557789,
+        "std": 0.10110874734679973,
+        "min": -0.733163051,
+        "max": -0.309856161
+      },
+      "salt_ecfp_pca_2": {
+        "mean": -0.577777529281407,
+        "std": 0.21111995709258777,
+        "min": -0.8897859,
+        "max": -0.412779777
+      },
+      "salt_ecfp_pca_3": {
+        "mean": -0.31561594370854273,
+        "std": 0.055728176581194534,
+        "min": -0.430759472,
+        "max": -0.2519296
+      },
+      "salt_ecfp_pca_4": {
+        "mean": 0.9797754024572862,
+        "std": 0.1553002379688361,
+        "min": 0.737934385,
+        "max": 1.105527792
+      },
+      "salt_ecfp_pca_5": {
+        "mean": 0.038278770989949744,
+        "std": 0.21783104651418436,
+        "min": -0.506508095,
+        "max": 0.203689502
+      },
+      "salt_ecfp_pca_6": {
+        "mean": -0.2436154690904522,
+        "std": 0.10372137232107266,
+        "min": -0.408484039,
+        "max": -0.076665854
+      },
+      "salt_ecfp_pca_7": {
+        "mean": 0.19718436605527637,
+        "std": 0.09667582435081254,
+        "min": 0.008496047,
+        "max": 0.258766944
+      },
+      "salt_ecfp_pca_8": {
+        "mean": 0.27639575113065323,
+        "std": 0.05841330208607084,
+        "min": 0.16133813,
+        "max": 0.319099024
+      },
+      "salt_ecfp_pca_9": {
+        "mean": -0.18523602647738693,
+        "std": 0.14869564182081246,
+        "min": -0.352135175,
+        "max": 0.109062661
+      },
+      "mol_wt_solv": {
+        "mean": 152.2831290994975,
+        "std": 55.2953739489755,
+        "min": 74.07316494,
+        "max": 468.0426377
+      },
+      "mol_wt_salt": {
+        "mean": 173.22079446582913,
+        "std": 23.489278761115024,
+        "min": 144.0017749,
+        "max": 330.9414603
+      },
+      "conc_salt_1": {
+        "mean": 1.0971153846153845,
+        "std": 0.38371606118011375,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "theor_capacity": {
+        "mean": 153.21634615384616,
+        "std": 12.41770288898148,
+        "min": 150.0,
+        "max": 203.0
+      },
+      "amt_electrolyte": {
+        "mean": 48.64824120603015,
+        "std": 6.860580152023142,
+        "min": 13.0,
+        "max": 50.0
+      }
+    },
+    "target": {
+      "count": 208.0,
+      "mean": 0.23118980778846154,
+      "std": 0.30106237666047425,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0005610834999999999,
+      "75%": 0.5617142855,
+      "max": 0.827566667
+    },
+    "target_zero": 79,
+    "below_zero": 0,
+    "above_one": 0,
+    "literal_key_duplicates": {
+      "groups": 10,
+      "excess": 18
+    },
+    "vector_duplicates_including_missing": {
+      "groups": 11,
+      "excess": 26
+    },
+    "complete_vector_duplicates": {
+      "groups": 10,
+      "excess": 18
+    }
+  },
+  "required_conditions": {
+    "conc_salt_1": 1,
+    "theor_capacity": 150,
+    "amt_electrolyte": 50
+  },
+  "conditions_by_salt": [
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 13.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 40.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 30
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "[Li+].F[P-](F)(F)(F)(F)F",
+      "rows": 37
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "[Li+].O=C1O[B-](F)(F)OC1=O",
+      "rows": 39
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "[Li+].[N-](S(=O)(=O)F)S(=O)(=O)F",
+      "rows": 63
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": null,
+      "salt_comb_sm": "[Li+].[N-](S(=O)(=O)F)S(=O)(=O)F",
+      "rows": 9
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 161,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 2
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 13.0,
+      "salt_comb_sm": "F[B-](F)(F)F.O=S(=O)(F)[N-]S(=O)(=O)F.[Li+].[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 13.0,
+      "salt_comb_sm": "O=C1O[B-](F)(F)OC1=O.O=S(=O)(F)[N-]S(=O)(=O)F.[Li+].[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 13.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 4
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 2
+    },
+    {
+      "conc_salt_1": 1.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "[Li+].[N-](S(=O)(=O)F)S(=O)(=O)F",
+      "rows": 2
+    },
+    {
+      "conc_salt_1": 2.0,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 12
+    },
+    {
+      "conc_salt_1": 2.0,
+      "theor_capacity": 161,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 2.2,
+      "theor_capacity": 150,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 1
+    },
+    {
+      "conc_salt_1": 4.0,
+      "theor_capacity": 203,
+      "amt_electrolyte": 50.0,
+      "salt_comb_sm": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+      "rows": 2
+    }
+  ],
+  "dropped_source_indices": {
+    "missing_identity": [],
+    "nonfinite_features": [
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207
+    ],
+    "nonfinite_target": [],
+    "target_outside_0_1": [],
+    "different_conditions": [
+      4,
+      5,
+      6,
+      9,
+      16,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      55,
+      56,
+      57,
+      70,
+      77
+    ]
+  },
+  "dropped_counts": {
+    "missing_identity": 0,
+    "nonfinite_features": 9,
+    "nonfinite_target": 0,
+    "target_outside_0_1": 0,
+    "different_conditions": 30
+  },
+  "filtered": {
+    "rows": 169,
+    "missing": {
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "batch": 0,
+      "solv_ecfp_pca_0": 0,
+      "solv_ecfp_pca_1": 0,
+      "solv_ecfp_pca_2": 0,
+      "solv_ecfp_pca_3": 0,
+      "solv_ecfp_pca_4": 0,
+      "solv_ecfp_pca_5": 0,
+      "solv_ecfp_pca_6": 0,
+      "solv_ecfp_pca_7": 0,
+      "solv_ecfp_pca_8": 0,
+      "solv_ecfp_pca_9": 0,
+      "salt_ecfp_pca_0": 0,
+      "salt_ecfp_pca_1": 0,
+      "salt_ecfp_pca_2": 0,
+      "salt_ecfp_pca_3": 0,
+      "salt_ecfp_pca_4": 0,
+      "salt_ecfp_pca_5": 0,
+      "salt_ecfp_pca_6": 0,
+      "salt_ecfp_pca_7": 0,
+      "salt_ecfp_pca_8": 0,
+      "salt_ecfp_pca_9": 0,
+      "mol_wt_solv": 0,
+      "mol_wt_salt": 0,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 0,
+      "norm_capacity_1": 0,
+      "norm_capacity_2": 0,
+      "norm_capacity_3": 0,
+      "norm_capacity_4": 0,
+      "norm_capacity_5": 0,
+      "norm_capacity_6": 0,
+      "norm_capacity_7": 0,
+      "norm_capacity_8": 0,
+      "norm_capacity_9": 0,
+      "norm_capacity_10": 0,
+      "norm_capacity_11": 0,
+      "norm_capacity_12": 0,
+      "norm_capacity_13": 0,
+      "norm_capacity_14": 0,
+      "norm_capacity_15": 0,
+      "norm_capacity_16": 0,
+      "norm_capacity_17": 0,
+      "norm_capacity_18": 0,
+      "norm_capacity_19": 0,
+      "norm_capacity_20": 0,
+      "norm_capacity_21": 0,
+      "norm_capacity_22": 0,
+      "norm_capacity_23": 0,
+      "expt_test": 0
+    },
+    "infinite": {
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "batch": 0,
+      "solv_ecfp_pca_0": 0,
+      "solv_ecfp_pca_1": 0,
+      "solv_ecfp_pca_2": 0,
+      "solv_ecfp_pca_3": 0,
+      "solv_ecfp_pca_4": 0,
+      "solv_ecfp_pca_5": 0,
+      "solv_ecfp_pca_6": 0,
+      "solv_ecfp_pca_7": 0,
+      "solv_ecfp_pca_8": 0,
+      "solv_ecfp_pca_9": 0,
+      "salt_ecfp_pca_0": 0,
+      "salt_ecfp_pca_1": 0,
+      "salt_ecfp_pca_2": 0,
+      "salt_ecfp_pca_3": 0,
+      "salt_ecfp_pca_4": 0,
+      "salt_ecfp_pca_5": 0,
+      "salt_ecfp_pca_6": 0,
+      "salt_ecfp_pca_7": 0,
+      "salt_ecfp_pca_8": 0,
+      "salt_ecfp_pca_9": 0,
+      "mol_wt_solv": 0,
+      "mol_wt_salt": 0,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 0,
+      "norm_capacity_1": 0,
+      "norm_capacity_2": 0,
+      "norm_capacity_3": 0,
+      "norm_capacity_4": 0,
+      "norm_capacity_5": 0,
+      "norm_capacity_6": 0,
+      "norm_capacity_7": 0,
+      "norm_capacity_8": 0,
+      "norm_capacity_9": 0,
+      "norm_capacity_10": 0,
+      "norm_capacity_11": 0,
+      "norm_capacity_12": 0,
+      "norm_capacity_13": 0,
+      "norm_capacity_14": 0,
+      "norm_capacity_15": 0,
+      "norm_capacity_16": 0,
+      "norm_capacity_17": 0,
+      "norm_capacity_18": 0,
+      "norm_capacity_19": 0,
+      "norm_capacity_20": 0,
+      "norm_capacity_21": 0,
+      "norm_capacity_22": 0,
+      "norm_capacity_23": 0,
+      "expt_test": 0
+    },
+    "features": {
+      "solv_ecfp_pca_0": {
+        "mean": -0.40893295498816573,
+        "std": 0.8278102806878227,
+        "min": -1.61837021,
+        "max": 1.447439595
+      },
+      "solv_ecfp_pca_1": {
+        "mean": -1.1814005390355031,
+        "std": 0.5201797987021514,
+        "min": -1.86306934,
+        "max": 0.636089802
+      },
+      "solv_ecfp_pca_2": {
+        "mean": 0.7306242858934912,
+        "std": 0.41548788297152855,
+        "min": -0.30399985,
+        "max": 1.726344181
+      },
+      "solv_ecfp_pca_3": {
+        "mean": -0.20556640664497045,
+        "std": 0.6177660347132312,
+        "min": -0.934742084,
+        "max": 1.444529414
+      },
+      "solv_ecfp_pca_4": {
+        "mean": -0.030732431071005914,
+        "std": 0.5013270286740363,
+        "min": -1.12770827,
+        "max": 1.109053402
+      },
+      "solv_ecfp_pca_5": {
+        "mean": 0.1528421476035503,
+        "std": 0.5335905649299244,
+        "min": -0.895699857,
+        "max": 1.295648251
+      },
+      "solv_ecfp_pca_6": {
+        "mean": 0.22286801778698223,
+        "std": 0.7316737857885135,
+        "min": -1.378522327,
+        "max": 1.573874667
+      },
+      "solv_ecfp_pca_7": {
+        "mean": 0.2327060525029586,
+        "std": 0.43697832272679904,
+        "min": -0.874409656,
+        "max": 1.288009264
+      },
+      "solv_ecfp_pca_8": {
+        "mean": -0.3112037492721893,
+        "std": 0.44940303915878393,
+        "min": -1.325942591,
+        "max": 0.769220281
+      },
+      "solv_ecfp_pca_9": {
+        "mean": -0.5591563274142012,
+        "std": 0.36024080170534556,
+        "min": -1.341981685,
+        "max": 0.417589841
+      },
+      "salt_ecfp_pca_0": {
+        "mean": -2.096256402970414,
+        "std": 0.24910661938145084,
+        "min": -2.371316852,
+        "max": -1.667608532
+      },
+      "salt_ecfp_pca_1": {
+        "mean": -0.43937876909467455,
+        "std": 0.10698588660183975,
+        "min": -0.618448488,
+        "max": -0.309856161
+      },
+      "salt_ecfp_pca_2": {
+        "mean": -0.6063304577396449,
+        "std": 0.2169026868015921,
+        "min": -0.8897859,
+        "max": -0.412779777
+      },
+      "salt_ecfp_pca_3": {
+        "mean": -0.3198600711242604,
+        "std": 0.05889741907518419,
+        "min": -0.430759472,
+        "max": -0.287006982
+      },
+      "salt_ecfp_pca_4": {
+        "mean": 0.9589306013550295,
+        "std": 0.15965846331621958,
+        "min": 0.737934385,
+        "max": 1.09957985
+      },
+      "salt_ecfp_pca_5": {
+        "mean": 0.025907363781065094,
+        "std": 0.22929555139926144,
+        "min": -0.387958044,
+        "max": 0.203689502
+      },
+      "salt_ecfp_pca_6": {
+        "mean": -0.23011522541420118,
+        "std": 0.10609202925039318,
+        "min": -0.322338982,
+        "max": -0.076665854
+      },
+      "salt_ecfp_pca_7": {
+        "mean": 0.18710157074556213,
+        "std": 0.10130643228173418,
+        "min": 0.008496047,
+        "max": 0.258766944
+      },
+      "salt_ecfp_pca_8": {
+        "mean": 0.27316151592307697,
+        "std": 0.06181370598088732,
+        "min": 0.16133813,
+        "max": 0.319099024
+      },
+      "salt_ecfp_pca_9": {
+        "mean": -0.1707192673017751,
+        "std": 0.1557334976103338,
+        "min": -0.272647965,
+        "max": 0.109062661
+      },
+      "mol_wt_solv": {
+        "mean": 150.19051266426035,
+        "std": 55.58389189158099,
+        "min": 74.07316494,
+        "max": 468.0426377
+      },
+      "mol_wt_salt": {
+        "mean": 169.37708187041417,
+        "std": 19.66926769130623,
+        "min": 144.0017749,
+        "max": 186.9396855
+      },
+      "conc_salt_1": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "theor_capacity": {
+        "mean": 150.0,
+        "std": 0.0,
+        "min": 150.0,
+        "max": 150.0
+      },
+      "amt_electrolyte": {
+        "mean": 50.0,
+        "std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      }
+    },
+    "target": {
+      "count": 169.0,
+      "mean": 0.1702115514733728,
+      "std": 0.2687304648822859,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 8e-06,
+      "75%": 0.370866667,
+      "max": 0.827566667
+    },
+    "target_zero": 78,
+    "below_zero": 0,
+    "above_one": 0,
+    "literal_key_duplicates": {
+      "groups": 5,
+      "excess": 10
+    },
+    "vector_duplicates_including_missing": {
+      "groups": 5,
+      "excess": 10
+    },
+    "complete_vector_duplicates": {
+      "groups": 5,
+      "excess": 10
+    }
+  },
+  "final": {
+    "rows": 159,
+    "missing": {
+      "candidate_id": 0,
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 0,
+      "solv_ecfp_pca_0": 0,
+      "solv_ecfp_pca_1": 0,
+      "solv_ecfp_pca_2": 0,
+      "solv_ecfp_pca_3": 0,
+      "solv_ecfp_pca_4": 0,
+      "solv_ecfp_pca_5": 0,
+      "solv_ecfp_pca_6": 0,
+      "solv_ecfp_pca_7": 0,
+      "solv_ecfp_pca_8": 0,
+      "solv_ecfp_pca_9": 0,
+      "salt_ecfp_pca_0": 0,
+      "salt_ecfp_pca_1": 0,
+      "salt_ecfp_pca_2": 0,
+      "salt_ecfp_pca_3": 0,
+      "salt_ecfp_pca_4": 0,
+      "salt_ecfp_pca_5": 0,
+      "salt_ecfp_pca_6": 0,
+      "salt_ecfp_pca_7": 0,
+      "salt_ecfp_pca_8": 0,
+      "salt_ecfp_pca_9": 0,
+      "mol_wt_solv": 0,
+      "mol_wt_salt": 0,
+      "norm_capacity_3": 0,
+      "replicate_count": 0,
+      "expt_test": 0,
+      "batch": 0,
+      "source_index": 0
+    },
+    "infinite": {
+      "candidate_id": 0,
+      "solv_comb_sm": 0,
+      "salt_comb_sm": 0,
+      "conc_salt_1": 0,
+      "theor_capacity": 0,
+      "amt_electrolyte": 0,
+      "solv_ecfp_pca_0": 0,
+      "solv_ecfp_pca_1": 0,
+      "solv_ecfp_pca_2": 0,
+      "solv_ecfp_pca_3": 0,
+      "solv_ecfp_pca_4": 0,
+      "solv_ecfp_pca_5": 0,
+      "solv_ecfp_pca_6": 0,
+      "solv_ecfp_pca_7": 0,
+      "solv_ecfp_pca_8": 0,
+      "solv_ecfp_pca_9": 0,
+      "salt_ecfp_pca_0": 0,
+      "salt_ecfp_pca_1": 0,
+      "salt_ecfp_pca_2": 0,
+      "salt_ecfp_pca_3": 0,
+      "salt_ecfp_pca_4": 0,
+      "salt_ecfp_pca_5": 0,
+      "salt_ecfp_pca_6": 0,
+      "salt_ecfp_pca_7": 0,
+      "salt_ecfp_pca_8": 0,
+      "salt_ecfp_pca_9": 0,
+      "mol_wt_solv": 0,
+      "mol_wt_salt": 0,
+      "norm_capacity_3": 0,
+      "replicate_count": 0,
+      "expt_test": 0,
+      "batch": 0,
+      "source_index": 0
+    },
+    "features": {
+      "solv_ecfp_pca_0": {
+        "mean": -0.3758795937295597,
+        "std": 0.8413646938285179,
+        "min": -1.61837021,
+        "max": 1.447439595
+      },
+      "solv_ecfp_pca_1": {
+        "mean": -1.1798480672075469,
+        "std": 0.534240216864513,
+        "min": -1.86306934,
+        "max": 0.636089802
+      },
+      "solv_ecfp_pca_2": {
+        "mean": 0.709260054509434,
+        "std": 0.41735279285592536,
+        "min": -0.30399985,
+        "max": 1.726344181
+      },
+      "solv_ecfp_pca_3": {
+        "mean": -0.17984405848427673,
+        "std": 0.6275380540338181,
+        "min": -0.934742084,
+        "max": 1.444529414
+      },
+      "solv_ecfp_pca_4": {
+        "mean": -0.03429957164150942,
+        "std": 0.5047816745406458,
+        "min": -1.12770827,
+        "max": 1.109053402
+      },
+      "solv_ecfp_pca_5": {
+        "mean": 0.15743998594339625,
+        "std": 0.5467227830646577,
+        "min": -0.895699857,
+        "max": 1.295648251
+      },
+      "solv_ecfp_pca_6": {
+        "mean": 0.16711377235849065,
+        "std": 0.7153780322866076,
+        "min": -1.378522327,
+        "max": 1.573874667
+      },
+      "solv_ecfp_pca_7": {
+        "mean": 0.2242953659811321,
+        "std": 0.4476163266521815,
+        "min": -0.874409656,
+        "max": 1.288009264
+      },
+      "solv_ecfp_pca_8": {
+        "mean": -0.3040311800566038,
+        "std": 0.4597916784108905,
+        "min": -1.325942591,
+        "max": 0.769220281
+      },
+      "solv_ecfp_pca_9": {
+        "mean": -0.5692030413081761,
+        "std": 0.3688498406237758,
+        "min": -1.341981685,
+        "max": 0.417589841
+      },
+      "salt_ecfp_pca_0": {
+        "mean": -2.091833578628931,
+        "std": 0.25622041962669495,
+        "min": -2.371316852,
+        "max": -1.667608532
+      },
+      "salt_ecfp_pca_1": {
+        "mean": -0.4408607346981132,
+        "std": 0.11015016103756321,
+        "min": -0.618448488,
+        "max": -0.309856161
+      },
+      "salt_ecfp_pca_2": {
+        "mean": -0.6185034565283017,
+        "std": 0.21795480179522664,
+        "min": -0.8897859,
+        "max": -0.412779777
+      },
+      "salt_ecfp_pca_3": {
+        "mean": -0.3217685091823899,
+        "std": 0.06022055561933715,
+        "min": -0.430759472,
+        "max": -0.287006982
+      },
+      "salt_ecfp_pca_4": {
+        "mean": 0.9500847366603773,
+        "std": 0.16054091380716606,
+        "min": 0.737934385,
+        "max": 1.09957985
+      },
+      "salt_ecfp_pca_5": {
+        "mean": 0.019440323955974843,
+        "std": 0.23493147482325252,
+        "min": -0.387958044,
+        "max": 0.203689502
+      },
+      "salt_ecfp_pca_6": {
+        "mean": -0.22431498915094347,
+        "std": 0.10675079604474604,
+        "min": -0.322338982,
+        "max": -0.076665854
+      },
+      "salt_ecfp_pca_7": {
+        "mean": 0.18259431456603772,
+        "std": 0.10279614403311749,
+        "min": 0.008496047,
+        "max": 0.258766944
+      },
+      "salt_ecfp_pca_8": {
+        "mean": 0.27136167535220124,
+        "std": 0.06330618241701992,
+        "min": 0.16133813,
+        "max": 0.319099024
+      },
+      "salt_ecfp_pca_9": {
+        "mean": -0.1643086573836478,
+        "std": 0.1583950776259093,
+        "min": -0.272647965,
+        "max": 0.109062661
+      },
+      "mol_wt_solv": {
+        "mean": 148.2236332006289,
+        "std": 55.957730573781866,
+        "min": 74.07316494,
+        "max": 468.0426377
+      },
+      "mol_wt_salt": {
+        "mean": 168.27251560440249,
+        "std": 19.76402151148776,
+        "min": 144.0017749,
+        "max": 186.9396855
+      },
+      "conc_salt_1": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "theor_capacity": {
+        "mean": 150.0,
+        "std": 0.0,
+        "min": 150.0,
+        "max": 150.0
+      },
+      "amt_electrolyte": {
+        "mean": 50.0,
+        "std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      }
+    },
+    "target": {
+      "count": 159.0,
+      "mean": 0.14302155889433962,
+      "std": 0.24898990016778788,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 6.67e-06,
+      "75%": 0.2463833335,
+      "max": 0.827566667
+    },
+    "target_zero": 78,
+    "below_zero": 0,
+    "above_one": 0,
+    "literal_key_duplicates": {
+      "groups": 0,
+      "excess": 0
+    },
+    "vector_duplicates_including_missing": {
+      "groups": 0,
+      "excess": 0
+    },
+    "complete_vector_duplicates": {
+      "groups": 0,
+      "excess": 0
+    }
+  },
+  "aggregated_rows": 10,
+  "replicate_histogram": {
+    "1": 154,
+    "2": 3,
+    "4": 1,
+    "5": 1
+  },
+  "policy": "Canonical SMILES + fixed conditions; average valid replicates. Keep zeros.",
+  "scaling": "Source PCA scores and physical values are not jointly standardized. Fit scaling only on observed rows per iteration."
+}

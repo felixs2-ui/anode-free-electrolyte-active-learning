@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.tmp
+.venv/
+.env*
+.vscode/
+.idea/
+*.zip
+data/raw/
+data/processed/mpl/
+reference/
+report/install.log
